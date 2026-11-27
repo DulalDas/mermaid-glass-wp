@@ -1,0 +1,20 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "dd/mermaid-glass",
+  "title": "Mermaid Diagram",
+  "category": "media",
+  "icon": "networking",
+  "description": "Text-to-diagram with live preview.",
+  "keywords": ["mermaid","diagram","flowchart","uml"],
+  "attributes": {
+    "source": {"type":"string","default":"flowchart LR\n  A[Idea] --> B{Works?}\n  B -- yes --> C[Ship it]\n  B -- no --> D[Fix] --> B"},
+    "theme": {"type":"string","default":"aurora"},
+    "caption": {"type":"string","default":""},
+    "alt": {"type":"string","default":""},
+    "download": {"type":"boolean","default":true}
+  },
+  "supports": {"align":["wide","full"],"html":false},
+  "editorScript": ["ddmg-mermaid","file:./build/editor.js"],
+  "editorStyle": "file:./build/editor.css"
+}
